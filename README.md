@@ -13,4 +13,8 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+-->I'm **Daniel Tewelde**, a Computer Science student at SFSU.  
+
+
+
+> *“Proper planning and preparation prevents poor performance.”* – A reminder I live by 🚀
